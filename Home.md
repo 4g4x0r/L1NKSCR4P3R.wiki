@@ -26,4 +26,4 @@ Haz clic en el botón "Submit" para enviar el formulario.
 El programa realizará el web scraping y mostrará una lista de URLs filtradas que coinciden con la palabra clave.
 Puedes hacer clic en cada URL para abrir la página en una nueva pestaña.
 
-![](https://i.imgur.com/ekt3Cll.png)
+![](https://i.imgur.com/YQZfC7D.png)
